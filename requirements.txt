@@ -1,0 +1,5 @@
+google-cloud-bigquery
+gspread
+google-auth
+requests
+python-dotenv
